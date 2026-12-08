@@ -197,6 +197,7 @@ Postdoctoral Researcher
 ::: {.column width="50%"}
 ### Resources and events
 
+- [Conditional consequences of the December 2026 announcement](https://amosturchet.github.io/0812-consequences/)
 - [Math arXiv](https://arxiv.org/archive/math)
 - [MathSciNet](https://mathscinet.ams.org/mathscinet/)
 - [Practical suggestions for mathematical writing](http://www-math.mit.edu/~poonen/papers/writing.pdf) — Poonen
