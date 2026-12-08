@@ -65,8 +65,6 @@ I organize the [Geometry Seminars](http://ricerca.matfis.uniroma3.it//users/geom
 
 ### Other
 
-- [Conditional consequences of the December 2026 announcement](https://amosturchet.github.io/0812-consequences/)
-
 ::: {#other-list}
 :::
 
@@ -197,6 +195,7 @@ Postdoctoral Researcher
 ::: {.column width="50%"}
 ### Resources and events
 
+- [Conditional consequences of the December 2026 announcement](https://amosturchet.github.io/0812-consequences/) — a catalogue of consequences of results announced by mathematician Levent Alpöge and obtained jointly with a collaborator.
 - [Math arXiv](https://arxiv.org/archive/math)
 - [MathSciNet](https://mathscinet.ams.org/mathscinet/)
 - [Practical suggestions for mathematical writing](http://www-math.mit.edu/~poonen/papers/writing.pdf) — Poonen
