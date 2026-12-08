@@ -65,6 +65,8 @@ I organize the [Geometry Seminars](http://ricerca.matfis.uniroma3.it//users/geom
 
 ### Other
 
+- [Conditional consequences of the December 2026 announcement](https://amosturchet.github.io/0812-consequences/)
+
 ::: {#other-list}
 :::
 
